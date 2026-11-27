@@ -45,7 +45,7 @@ Then export:
 - or the **captions alone** as a transparent ProRes 4444 overlay
 - or an **SRT** subtitle file
 
-<p align="center"><img src="docs/captions-app.png" alt="The HT Captions app: a video with captions, the timeline and the Style step" width="100%"></p>
+<p align="center"><img src="docs/captions-editor.png" alt="The HT Captions app: a video with captions, the timeline and the Style step" width="100%"></p>
 
 **Claude can work in it.** In HT Captions, open **Settings › Claude** and click **Connect**. Then ask Claude to transcribe a whole folder of videos, save work files, make brands, change the layout, fix, split and move captions, and export. Claude works in the open app, so you see every change, and it never sees your API keys.
 
