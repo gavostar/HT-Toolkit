@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/gavostar/HT-Toolkit/releases/latest/download/HT-Toolkit.dmg"><b>⬇&nbsp; Download HT Toolkit for Mac</b></a>
   &nbsp;·&nbsp; macOS 12 or later on Apple silicon, macOS 13 or later on Intel
-  <br><sub>One app installs and updates everything below. Free to use. The plugins and apps need Apple silicon (M1 and newer) and macOS 14 or later.</sub>
+  <br><sub>One app installs and updates everything below. Free to use; the HT Captions app needs an account, made with an invite code. The plugins and apps need Apple silicon (M1 and newer) and macOS 14 or later.</sub>
 </p>
 
 ---
@@ -22,31 +22,36 @@ Lets **Claude** work inside your project: it looks at the timeline and the pictu
 - When the other app does a part better, Claude says so and hands it over: an animation made in After Effects comes back into Premiere as a live **Dynamic Link** comp.
 - When you ask for a LUT without saying which, Claude asks you: which one, and whether to find it in your files or let you pick it.
 
-### <img src="docs/icons/captions.png" width="28" align="top">&nbsp; HT Captions
-`After Effects` `Premiere Pro` `ElevenLabs`
-
-Animated captions in any language — transcribed **on your Mac** or with **ElevenLabs**, with word-level timing. It can ignore music and sound effects and tell speakers apart, and an optional AI spell-check tidies names and tricky words. Six animations: static, word highlight, pop-in, karaoke, bounce and typewriter. Add a box behind the lines or the spoken word (it glides from word to word), a stroke, a shadow or motion blur, then save your looks: a saved style remembers where the captions sit. **Brand templates** keep a brand's names and terms (spelled right when transcribing) together with its style, one click to switch, and you can share them as `.htbrand` files. In After Effects the captions are one precomp, and in Premiere one nested sequence, so you move them as a single piece.
-
-<p align="center"><img src="docs/captions-plugin.png" alt="HT Captions in After Effects: captions on the comp and the HT Captions Timeline window" width="100%"></p>
-
 ### <img src="docs/icons/multiwav.png" width="28" align="top">&nbsp; HT MultiWav
 `After Effects` `Premiere Pro`
 
 Paste a YouTube, Spotify, Instagram or TikTok link and get WAV, MP3 or MP4, imported straight into a bin. Videos are converted so Premiere can edit them. **Add to Timeline** (Premiere) or **Add to Composition** (After Effects) puts the download at the playhead.
+
+> The **HT Captions panel** for After Effects and Premiere Pro is retired: captions are made in the HT Captions app below, which does everything the panel did and more. If you still have the panel, HT Toolkit offers to remove it.
 
 ## Apps
 
 Mac apps that work on their own, no Adobe app needed. Install them from the **Apps** section of HT Toolkit.
 
 ### <img src="docs/icons/captions.png" width="28" align="top">&nbsp; HT Captions
-`Mac app` `ElevenLabs`
+`Mac app` `ElevenLabs` `Claude`
 
-The same captions for any **finished video** — transcribed on your Mac or with ElevenLabs, with the same optional AI spell-check. Drop a video in, edit the words and their timing, pick a look and drag the captions where you want them. Safe-zone guides for TikTok, Reels and Shorts help with placement. Before any video is open, sample captions play on a loop, so you can build styles and brand templates first. Then export:
+Animated captions for any **finished video**, in any language, transcribed **on your Mac** or with **ElevenLabs**, with word-level timing. It can ignore music and sound effects and tell speakers apart, numbers are written as digits, and an optional AI check with Claude tidies names and tricky words. Drop a video in and follow the four steps at the side: **Brand**, **Transcription**, **Edit** and **Style**. Fix words and their timing on the timeline, split and join captions, and drag them where you want them in the picture. Safe-zone guides for TikTok, Reels and Shorts help with placement.
+
+Seven animations: static, word highlight, pop-in, karaoke, bounce, typewriter and appear. Add a box behind the lines or the spoken word (it glides from word to word), a stroke, a shadow or motion blur. **Brand templates** keep a brand's names and terms (written exactly as you set them), its caption style, where the captions sit and how they break into lines, one click to switch, and you can share them as `.htbrand` files. Before any video is open, sample captions play on a loop, so you can build styles and brand templates first. Light and dark, with keyboard shortcuts you can change.
+
+Then export:
 - an **MP4** (H.264 + AAC) that plays on Mac, Windows, phones and the web
 - or the **captions alone** as a transparent ProRes 4444 overlay
 - or an **SRT** subtitle file
 
-<p align="center"><img src="docs/captions-app.png" alt="The HT Captions app" width="100%"></p>
+<p align="center"><img src="docs/captions-app.png" alt="The HT Captions app: a video with captions, the timeline and the Style step" width="100%"></p>
+
+**Claude can work in it.** In HT Captions, open **Settings › Claude** and click **Connect**. Then ask Claude to transcribe a whole folder of videos, save work files, make brands, change the layout, fix, split and move captions, and export. Claude works in the open app, so you see every change, and it never sees your API keys.
+
+**You need an account.** HT Captions opens after you sign in. To register you need an **invite code** from the author, plus your name, email and a password. Signing in needs an internet connection; your videos stay on your Mac. Your name, photo and password are under the round button at the top right.
+
+<p align="center"><img src="docs/captions-signin.png" alt="HT Captions: sign in or register with an invite code" width="100%"></p>
 
 ## Ask Claude to edit for you
 
@@ -102,7 +107,7 @@ Click **Open Anyway** once more, then enter your password or use Touch ID. HT To
 In HT Toolkit:
 - Pick **After Effects** or **Premiere Pro** and click **Install All**. Restart that app and open the panels from **Window › Extensions**.
 - For HT AI Editor, open **Claude** and click **Connect** for each app. Claude asks you to confirm.
-- For the HT Captions app, click **Install** under **Apps**.
+- For the HT Captions app, click **Install** under **Apps**, then open it and register with your invite code.
 
 On an Intel Mac, or before macOS 14, HT Toolkit opens and says that the plugins and apps can't be installed on that Mac yet.
 
@@ -118,7 +123,7 @@ English, Deutsch, Slovenčina, Čeština, Magyar and Español. Pick yours at the
 
 ## Privacy
 
-By default, transcription, voice isolation and captions run **on your Mac**, and your media is never uploaded. If you pick **ElevenLabs** for transcription or voice isolation, that audio is sent to ElevenLabs with your own key; the optional AI spell-check sends only the caption text to Claude. HT AI Editor talks to Claude only when you ask Claude to edit, through the Claude app you're signed in to. HT MultiWav downloads only the links you paste.
+By default, transcription, voice isolation and captions run **on your Mac**, and your media is never uploaded. If you pick **ElevenLabs** for transcription or voice isolation, that audio is sent to ElevenLabs with your own key; the optional AI spell-check sends only the caption text to Claude. Your HT Captions account (name, email and a salted hash of your password, never the password itself, and a photo if you add one) is kept in a private store run by the author. HT AI Editor talks to Claude only when you ask Claude to edit, through the Claude app you're signed in to. HT MultiWav downloads only the links you paste.
 
 ## Uninstall
 
