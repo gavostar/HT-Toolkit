@@ -121,6 +121,7 @@ The most common ones (rough cut, clean up silences, cut by what's said, make it 
 Paste a YouTube, Spotify, Instagram or TikTok link and get WAV, MP3 or MP4, imported straight into a bin. Videos are converted so Premiere can edit them. **Add to Timeline** (Premiere) or **Add to Composition** (After Effects) puts the download at the playhead.
 
 <p align="center"><img src="docs/multiwav-panel.jpg" alt="The HT MultiWav panel: paste a link, pick a format and quality, it lands in your bin" width="100%"></p>
+<p align="center"><img src="docs/premiere.jpg" alt="The HT MultiWav panel docked in Premiere Pro, next to the program monitor, the project and the timeline" width="100%"></p>
 
 > The **HT Captions panel** for After Effects and Premiere Pro is retired: captions are made in the HT Captions app, which does everything the panel did and more. If you still have the panel, HT Toolkit offers to remove it.
 
