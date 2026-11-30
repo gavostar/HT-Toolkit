@@ -14,13 +14,11 @@
 
 <p align="center"><sub>One app installs and updates everything below. Free to use; the HT Captions app needs an account, made with an invite code.<br>HT Toolkit opens on macOS 12 or later (Apple silicon) and macOS 13 or later (Intel); the plugins and apps need Apple silicon and macOS 14 or later.</sub></p>
 
-<table>
-  <tr>
-    <td width="33%"><a href="#-ht-captions"><img src="docs/card-captions.png" alt="HT Captions: a Mac app for animated, on-brand captions" width="100%"></a></td>
-    <td width="33%"><a href="#-ht-ai-editor"><img src="docs/card-aieditor.png" alt="HT AI Editor: Claude edits your timeline in After Effects and Premiere Pro" width="100%"></a></td>
-    <td width="33%"><a href="#-ht-multiwav"><img src="docs/card-multiwav.png" alt="HT MultiWav: downloads from YouTube, Spotify, Instagram and TikTok into your bin" width="100%"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="#-ht-captions"><img src="docs/tile-captions.png" alt="HT Captions: a Mac app for animated, on-brand captions" width="32%"></a>
+  <a href="#-ht-ai-editor"><img src="docs/tile-aieditor.png" alt="HT AI Editor: Claude edits your timeline in After Effects and Premiere Pro" width="32%"></a>
+  <a href="#-ht-multiwav"><img src="docs/tile-multiwav.png" alt="HT MultiWav: downloads from YouTube, Spotify, Instagram and TikTok into your bin" width="32%"></a>
+</p>
 
 ---
 
@@ -86,7 +84,7 @@ HT Captions opens after you sign in. To register you need an **invite code** fro
 
 Lets **Claude** work inside your project: it looks at the timeline and the picture, then cuts, trims, removes silences, adds effects, colour, LUTs, text, keyframes and markers, sets audio levels, exports and reframes. It can **transcribe your timeline on your Mac** to cut by what is said or line shots up with a voiceover. Every change can be undone.
 
-<p align="center"><img src="docs/aieditor.jpg" alt="HT AI Editor: timing in Premiere Pro, animation in After Effects" width="100%"></p>
+<p align="center"><img src="docs/aieditor-panel.jpg" alt="The HT AI Editor panel in After Effects, connected to Claude; timing in Premiere Pro, animation in After Effects" width="100%"></p>
 
 - When the other app does a part better, Claude says so and hands it over: an animation made in After Effects comes back into Premiere as a live **Dynamic Link** comp.
 - When you ask for a LUT without saying which, Claude asks you: which one, and whether to find it in your files or let you pick it.
@@ -122,7 +120,7 @@ The most common ones (rough cut, clean up silences, cut by what's said, make it 
 
 Paste a YouTube, Spotify, Instagram or TikTok link and get WAV, MP3 or MP4, imported straight into a bin. Videos are converted so Premiere can edit them. **Add to Timeline** (Premiere) or **Add to Composition** (After Effects) puts the download at the playhead.
 
-<p align="center"><img src="docs/multiwav.jpg" alt="HT MultiWav: paste a link, pick a format, it lands in your bin" width="100%"></p>
+<p align="center"><img src="docs/multiwav-panel.jpg" alt="The HT MultiWav panel: paste a link, pick a format and quality, it lands in your bin" width="100%"></p>
 
 > The **HT Captions panel** for After Effects and Premiere Pro is retired: captions are made in the HT Captions app, which does everything the panel did and more. If you still have the panel, HT Toolkit offers to remove it.
 
